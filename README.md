@@ -43,5 +43,4 @@ Some builds were done in collaboration with [@wannqn](https://t.me/wannqn) — h
  
 ---
  
-*I'm Brizzy — CS student from Tashkent, Uzbekistan. I learn by shipping: pick a device nobody supports, make it work, give it to real users.*
  
